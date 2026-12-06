@@ -1,0 +1,20 @@
+{
+  "name": "dom_toml",
+  "package": "dom-toml",
+  "version": "1.0.0",
+  "title": "مكتبة dom_toml — مكتبة dom_toml للغة APL للغة APL",
+  "description": "مكتبة dom_toml للغة APL. كلمات عربية للغة APL تلف حزمة dom_toml.",
+  "entry": "dom_toml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dom-toml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dom_toml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dom_toml"
+}
